@@ -1,1 +1,14 @@
 DS_Store
+
+# icloud_to_pdf credentials and output
+.env
+output/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
